@@ -1,0 +1,13 @@
+
+> notetaker-platform@1.0.0 dev
+> vite --port=5174 --host=0.0.0.0
+
+
+  VITE v5.4.21  ready in 193 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://192.168.100.142:5174/
+  ➜  Network: http://172.18.0.1:5174/
+  ➜  Network: http://172.19.0.1:5174/
+  ➜  press h + enter to show help
+Killed
